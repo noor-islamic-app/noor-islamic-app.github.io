@@ -1,0 +1,14 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>نور - أذكار وقرآن وصلاة</title>
+<style>:root{--g:#0f5c4d;--d:#D9B765}*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:#f6f3ea;color:#1b2b27;line-height:1.8}
+header{background:var(--g);color:#fff;text-align:center;padding:48px 20px}h1{margin:0;font-size:3rem;color:var(--d)}p.sub{margin:8px 0 22px;font-size:1.15rem}
+a.btn{display:inline-block;background:var(--d);color:#143;padding:12px 28px;border-radius:30px;font-weight:700;text-decoration:none}a.btn.off{opacity:.55;pointer-events:none}
+main{max-width:900px;margin:0 auto;padding:24px 18px}ul{padding-inline-start:20px}.shots{display:flex;gap:12px;overflow-x:auto;padding:8px 0}.shots img{height:420px;border-radius:14px;box-shadow:0 2px 10px #0003}
+footer{text-align:center;padding:24px;color:#666;font-size:.9rem}</style></head><body>
+<header><h1>نور</h1><p class="sub">أذكار، قرآن، مواقيت الصلاة والأذان في تطبيق واحد. مجاني، بدون إعلانات.</p>
+<a id="dl" class="btn off" href="#">التحميل غير متاح بعد</a><div id="ver" style="margin-top:10px;font-size:.95rem"></div></header>
+<main><h2>المميزات</h2><ul><li>أذكار الصباح والمساء وحصن المسلم بالصوت، مع ذكر المصدر</li><li>القرآن الكريم بمصحف المدينة وعدة قراء</li><li>مواقيت الصلاة والأذان بأصوات متعددة وإشعار الإقامة</li><li>الصلاة على النبي كل ساعة</li><li>أحاديث موثقة مع التخريج</li><li>يعمل دون إنترنت</li></ul>
+<h2>صور من التطبيق</h2><div class="shots" id="shots"></div>
+<h2>مصادر وتراخيص</h2><p>كل المحتوى الصوتي والنصي مأخوذ من مصادر مفتوحة الترخيص مع نسبة لأصحابها داخل التطبيق.</p></main>
+<footer>© نور</footer>
+<script>fetch('latest.json?'+Date.now()).then(r=>r.json()).then(j=>{if(j.apk_url){var a=document.getElementById('dl');a.href=j.apk_url;a.textContent='تحميل التطبيق (أندرويد)';a.classList.remove('off');document.getElementById('ver').textContent='الإصدار '+j.version}}).catch(()=>{});
+fetch('shots.json').then(r=>r.json()).then(l=>{var s=document.getElementById('shots');l.forEach(f=>{var i=new Image;i.src=f;i.alt='لقطة من التطبيق';s.appendChild(i)})}).catch(()=>{});</script></body></html>
