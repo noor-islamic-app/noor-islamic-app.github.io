@@ -1,0 +1,47 @@
+name: assemble-release-apk
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to assemble (e.g. v19)"
+        required: true
+        default: "v19"
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download the parts and join them
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          TAG="${{ inputs.tag }}"
+          mkdir -p parts
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "*noor-v19.part*" --dir parts
+          ls -l parts
+          files=$(ls parts | sort -t- -k1,1n)
+          echo "order: $files"
+          : > noor-v19.apk
+          for f in $files; do cat "parts/$f" >> noor-v19.apk; done
+          sha256sum noor-v19.apk
+          stat -c%s noor-v19.apk
+          test "$(stat -c%s noor-v19.apk)" = "92099385"
+      - name: Upload the joined APK to the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ inputs.tag }}"
+          gh release upload "$TAG" noor-v19.apk --repo "$GITHUB_REPOSITORY" --clobber
+      - name: Delete the part assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ inputs.tag }}"
+          for a in $(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets -q '.assets[].name' | grep 'part' || true); do
+            gh release delete-asset "$TAG" "$a" --repo "$GITHUB_REPOSITORY" --yes
+          done
