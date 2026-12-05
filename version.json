@@ -1,0 +1,8 @@
+{
+  "versionCode": 19,
+  "versionName": "19",
+  "apkUrl": "https://github.com/noor-islamic-app/noor-islamic-app.github.io/releases/download/v19/noor-v19.apk",
+  "size": 92099385,
+  "sha256": "39e4fca5a787d442c4ee0acf0048f2fc8623d1c272a38ff46d2133cf471458ca",
+  "changelog": "إصلاح اهتزاز شاشة القبلة وشاشة الملف الشخصي، تحسينات أداء، وإشعار نسخة جديدة داخل التطبيق. التثبيت: إزالة النسخة القديمة أولاً."
+}
