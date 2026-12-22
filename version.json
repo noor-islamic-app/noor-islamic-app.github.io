@@ -1,7 +1,7 @@
 {
   "versionCode": 20,
   "versionName": "20",
-  "apkUrl": "https://noor-islamic-app.github.io/noor-v20.apk",
+  "apkUrl": "https://noor-islamic-app.github.io/noor-v20-fixed.apk",
   "size": 95330733,
   "sha256": "3167b5240501717929ca67a2a22a0814d8cdb9e079cabca3245049feb2355d53",
   "changelog": "شاشة أذان كاملة الشاشة مع فيديو خلفية وزرّي إخفاء وإغلاق، معرض خلفيات بخمسة تصنيفات مع الحفظ في استوديو الجهاز، وإصلاح مشكلة خطأ تحليل الحزمة عند التثبيت. التثبيت فوق النسخة القديمة بدون حذف."
