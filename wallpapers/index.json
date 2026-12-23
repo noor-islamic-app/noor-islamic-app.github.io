@@ -1,0 +1,139 @@
+{
+ "v": 1,
+ "categories": [
+  {
+   "k": "dawn",
+   "n": "مساجد وقت الفجر"
+  },
+  {
+   "k": "callig",
+   "n": "خط عربي"
+  },
+  {
+   "k": "geo",
+   "n": "زخارف هندسية"
+  },
+  {
+   "k": "night",
+   "n": "صحراء وسماء الليل"
+  },
+  {
+   "k": "oled",
+   "n": "أسود للشاشات"
+  },
+  {
+   "k": "light",
+   "n": "خفيف للنهار"
+  }
+ ],
+ "items": [
+  {
+   "f": "wallpapers/dawn/dawn-01.jpg",
+   "p": "wallpapers/dawn/prev/dawn-01.jpg",
+   "c": "dawn",
+   "n": "فجر المسجد"
+  },
+  {
+   "f": "wallpapers/dawn/dawn-02.jpg",
+   "p": "wallpapers/dawn/prev/dawn-02.jpg",
+   "c": "dawn",
+   "n": "بين القباب"
+  },
+  {
+   "f": "wallpapers/dawn/dawn-03.jpg",
+   "p": "wallpapers/dawn/prev/dawn-03.jpg",
+   "c": "dawn",
+   "n": "ضوء الفجر"
+  },
+  {
+   "f": "wallpapers/callig/callig-01.jpg",
+   "p": "wallpapers/callig/prev/callig-01.jpg",
+   "c": "callig",
+   "n": "الله"
+  },
+  {
+   "f": "wallpapers/callig/callig-02.jpg",
+   "p": "wallpapers/callig/prev/callig-02.jpg",
+   "c": "callig",
+   "n": "لا إله إلا الله"
+  },
+  {
+   "f": "wallpapers/callig/callig-03.jpg",
+   "p": "wallpapers/callig/prev/callig-03.jpg",
+   "c": "callig",
+   "n": "سبحان الله"
+  },
+  {
+   "f": "wallpapers/geo/geo-01.jpg",
+   "p": "wallpapers/geo/prev/geo-01.jpg",
+   "c": "geo",
+   "n": "نجمة ثمانية"
+  },
+  {
+   "f": "wallpapers/geo/geo-02.jpg",
+   "p": "wallpapers/geo/prev/geo-02.jpg",
+   "c": "geo",
+   "n": "زخرفة زرقاء"
+  },
+  {
+   "f": "wallpapers/geo/geo-03.jpg",
+   "p": "wallpapers/geo/prev/geo-03.jpg",
+   "c": "geo",
+   "n": "زخرفة نحاسية"
+  },
+  {
+   "f": "wallpapers/night/night-01.jpg",
+   "p": "wallpapers/night/prev/night-01.jpg",
+   "c": "night",
+   "n": "كثبان الليل"
+  },
+  {
+   "f": "wallpapers/night/night-02.jpg",
+   "p": "wallpapers/night/prev/night-02.jpg",
+   "c": "night",
+   "n": "سماء بنفسجية"
+  },
+  {
+   "f": "wallpapers/night/night-03.jpg",
+   "p": "wallpapers/night/prev/night-03.jpg",
+   "c": "night",
+   "n": "واحة ليل"
+  },
+  {
+   "f": "wallpapers/oled/oled-01.jpg",
+   "p": "wallpapers/oled/prev/oled-01.jpg",
+   "c": "oled",
+   "n": "هلال أسود"
+  },
+  {
+   "f": "wallpapers/oled/oled-02.jpg",
+   "p": "wallpapers/oled/prev/oled-02.jpg",
+   "c": "oled",
+   "n": "محراب أسود"
+  },
+  {
+   "f": "wallpapers/oled/oled-03.jpg",
+   "p": "wallpapers/oled/prev/oled-03.jpg",
+   "c": "oled",
+   "n": "نجمة وحيدة"
+  },
+  {
+   "f": "wallpapers/light/light-01.jpg",
+   "p": "wallpapers/light/prev/light-01.jpg",
+   "c": "light",
+   "n": "بسملة كريمية"
+  },
+  {
+   "f": "wallpapers/light/light-02.jpg",
+   "p": "wallpapers/light/prev/light-02.jpg",
+   "c": "light",
+   "n": "بسملة خضراء"
+  },
+  {
+   "f": "wallpapers/light/light-03.jpg",
+   "p": "wallpapers/light/prev/light-03.jpg",
+   "c": "light",
+   "n": "بسملة رملية"
+  }
+ ]
+}
