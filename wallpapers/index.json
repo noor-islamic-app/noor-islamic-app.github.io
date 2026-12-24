@@ -1,29 +1,33 @@
 {
  "v": 1,
+ "license": {
+  "name": "Pexels License",
+  "url": "https://www.pexels.com/license/"
+ },
  "categories": [
   {
    "k": "dawn",
-   "n": "مساجد وقت الفجر"
+   "n": "مساجد وقت الفجر والمغرب"
+  },
+  {
+   "k": "light",
+   "n": "مآذن وقناديل"
   },
   {
    "k": "callig",
-   "n": "خط عربي"
+   "n": "خط عربي وتذهيب"
   },
   {
    "k": "geo",
-   "n": "زخارف هندسية"
+   "n": "زخارف هندسية إسلامية"
   },
   {
    "k": "night",
-   "n": "صحراء وسماء الليل"
+   "n": "سماء ونجوم وصحراء"
   },
   {
    "k": "oled",
    "n": "أسود للشاشات"
-  },
-  {
-   "k": "light",
-   "n": "خفيف للنهار"
   }
  ],
  "items": [
@@ -31,109 +35,301 @@
    "f": "wallpapers/dawn/dawn-01.jpg",
    "p": "wallpapers/dawn/prev/dawn-01.jpg",
    "c": "dawn",
-   "n": "فجر المسجد"
+   "n": "مئذنة عند الغروب",
+   "src": "https://www.pexels.com/photo/19522634/",
+   "by": "Serdar Göksu",
+   "lic": "Pexels License",
+   "ph": 1
   },
   {
    "f": "wallpapers/dawn/dawn-02.jpg",
    "p": "wallpapers/dawn/prev/dawn-02.jpg",
    "c": "dawn",
-   "n": "بين القباب"
+   "n": "السليمانية عند المغرب",
+   "src": "https://www.pexels.com/photo/17567121/",
+   "by": "İbrahim Ak",
+   "lic": "Pexels License",
+   "ph": 1
   },
   {
    "f": "wallpapers/dawn/dawn-03.jpg",
    "p": "wallpapers/dawn/prev/dawn-03.jpg",
    "c": "dawn",
-   "n": "ضوء الفجر"
+   "n": "أفق المدينة",
+   "src": "https://www.pexels.com/photo/5717810/",
+   "by": "Maurício Mascaro",
+   "lic": "Pexels License",
+   "ph": 1
   },
   {
-   "f": "wallpapers/callig/callig-01.jpg",
-   "p": "wallpapers/callig/prev/callig-01.jpg",
-   "c": "callig",
-   "n": "الله"
+   "f": "wallpapers/dawn/dawn-04.jpg",
+   "p": "wallpapers/dawn/prev/dawn-04.jpg",
+   "c": "dawn",
+   "n": "طيور وسماء",
+   "src": "https://www.pexels.com/photo/556669/",
+   "by": "luizclas",
+   "lic": "Pexels License",
+   "ph": 1
   },
   {
-   "f": "wallpapers/callig/callig-02.jpg",
-   "p": "wallpapers/callig/prev/callig-02.jpg",
-   "c": "callig",
-   "n": "لا إله إلا الله"
-  },
-  {
-   "f": "wallpapers/callig/callig-03.jpg",
-   "p": "wallpapers/callig/prev/callig-03.jpg",
-   "c": "callig",
-   "n": "سبحان الله"
-  },
-  {
-   "f": "wallpapers/geo/geo-01.jpg",
-   "p": "wallpapers/geo/prev/geo-01.jpg",
-   "c": "geo",
-   "n": "نجمة ثمانية"
-  },
-  {
-   "f": "wallpapers/geo/geo-02.jpg",
-   "p": "wallpapers/geo/prev/geo-02.jpg",
-   "c": "geo",
-   "n": "زخرفة زرقاء"
-  },
-  {
-   "f": "wallpapers/geo/geo-03.jpg",
-   "p": "wallpapers/geo/prev/geo-03.jpg",
-   "c": "geo",
-   "n": "زخرفة نحاسية"
-  },
-  {
-   "f": "wallpapers/night/night-01.jpg",
-   "p": "wallpapers/night/prev/night-01.jpg",
-   "c": "night",
-   "n": "كثبان الليل"
-  },
-  {
-   "f": "wallpapers/night/night-02.jpg",
-   "p": "wallpapers/night/prev/night-02.jpg",
-   "c": "night",
-   "n": "سماء بنفسجية"
-  },
-  {
-   "f": "wallpapers/night/night-03.jpg",
-   "p": "wallpapers/night/prev/night-03.jpg",
-   "c": "night",
-   "n": "واحة ليل"
-  },
-  {
-   "f": "wallpapers/oled/oled-01.jpg",
-   "p": "wallpapers/oled/prev/oled-01.jpg",
-   "c": "oled",
-   "n": "هلال أسود"
-  },
-  {
-   "f": "wallpapers/oled/oled-02.jpg",
-   "p": "wallpapers/oled/prev/oled-02.jpg",
-   "c": "oled",
-   "n": "محراب أسود"
-  },
-  {
-   "f": "wallpapers/oled/oled-03.jpg",
-   "p": "wallpapers/oled/prev/oled-03.jpg",
-   "c": "oled",
-   "n": "نجمة وحيدة"
+   "f": "wallpapers/dawn/dawn-05.jpg",
+   "p": "wallpapers/dawn/prev/dawn-05.jpg",
+   "c": "dawn",
+   "n": "شفق السليمانية",
+   "src": "https://www.pexels.com/photo/34461178/",
+   "by": "Murat Marangoz",
+   "lic": "Pexels License",
+   "ph": 1
   },
   {
    "f": "wallpapers/light/light-01.jpg",
    "p": "wallpapers/light/prev/light-01.jpg",
    "c": "light",
-   "n": "بسملة كريمية"
+   "n": "قناديل مضاءة",
+   "src": "https://www.pexels.com/photo/1207513/",
+   "by": "Min An",
+   "lic": "Pexels License",
+   "ph": 1
   },
   {
    "f": "wallpapers/light/light-02.jpg",
    "p": "wallpapers/light/prev/light-02.jpg",
    "c": "light",
-   "n": "بسملة خضراء"
+   "n": "قوس المسجد",
+   "src": "https://www.pexels.com/photo/33583549/",
+   "by": "Mohammed Alim",
+   "lic": "Pexels License",
+   "ph": 1
   },
   {
    "f": "wallpapers/light/light-03.jpg",
    "p": "wallpapers/light/prev/light-03.jpg",
    "c": "light",
-   "n": "بسملة رملية"
+   "n": "إسطنبول مساءً",
+   "src": "https://www.pexels.com/photo/41335265/",
+   "by": "Abdullah Öğük",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/light/light-04.jpg",
+   "p": "wallpapers/light/prev/light-04.jpg",
+   "c": "light",
+   "n": "مآذن النبوي",
+   "src": "https://www.pexels.com/photo/33169789/",
+   "by": "Tarik Sami",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/light/light-05.jpg",
+   "p": "wallpapers/light/prev/light-05.jpg",
+   "c": "light",
+   "n": "داخل المسجد",
+   "src": "https://www.pexels.com/photo/39852211/",
+   "by": "Mohammed Alim",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/callig/callig-01.jpg",
+   "p": "wallpapers/callig/prev/callig-01.jpg",
+   "c": "callig",
+   "n": "كتاب مذهّب",
+   "src": "https://www.pexels.com/photo/13549654/",
+   "by": "belal obeid",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/callig/callig-02.jpg",
+   "p": "wallpapers/callig/prev/callig-02.jpg",
+   "c": "callig",
+   "n": "صفحة الفاتحة",
+   "src": "https://www.pexels.com/photo/28402807/",
+   "by": "Smooth Click",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/callig/callig-03.jpg",
+   "p": "wallpapers/callig/prev/callig-03.jpg",
+   "c": "callig",
+   "n": "مصحف على حامل",
+   "src": "https://www.pexels.com/photo/34548784/",
+   "by": "Beyza Yalçın",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/callig/callig-04.jpg",
+   "p": "wallpapers/callig/prev/callig-04.jpg",
+   "c": "callig",
+   "n": "خط ذهبي",
+   "src": "https://www.pexels.com/photo/20785886/",
+   "by": "Zeynep Sude Emek",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/callig/callig-05.jpg",
+   "p": "wallpapers/callig/prev/callig-05.jpg",
+   "c": "callig",
+   "n": "نقش على الجدار",
+   "src": "https://www.pexels.com/photo/16136084/",
+   "by": "Betül Balcı",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/geo/geo-01.jpg",
+   "p": "wallpapers/geo/prev/geo-01.jpg",
+   "c": "geo",
+   "n": "فسيفساء زرقاء",
+   "src": "https://www.pexels.com/photo/19439152/",
+   "by": "AXP Photography",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/geo/geo-02.jpg",
+   "p": "wallpapers/geo/prev/geo-02.jpg",
+   "c": "geo",
+   "n": "زخرفة هندسية",
+   "src": "https://www.pexels.com/photo/34256958/",
+   "by": "SONNIE WING",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/geo/geo-03.jpg",
+   "p": "wallpapers/geo/prev/geo-03.jpg",
+   "c": "geo",
+   "n": "سقف القبة",
+   "src": "https://www.pexels.com/photo/34982279/",
+   "by": "Muhtelifane",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/geo/geo-04.jpg",
+   "p": "wallpapers/geo/prev/geo-04.jpg",
+   "c": "geo",
+   "n": "فسيفساء المسجد",
+   "src": "https://www.pexels.com/photo/13295915/",
+   "by": "Sina Bahar",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/geo/geo-05.jpg",
+   "p": "wallpapers/geo/prev/geo-05.jpg",
+   "c": "geo",
+   "n": "عمارة مصرية",
+   "src": "https://www.pexels.com/photo/31774043/",
+   "by": "Nada Mohamed",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/night/night-01.jpg",
+   "p": "wallpapers/night/prev/night-01.jpg",
+   "c": "night",
+   "n": "درب التبانة",
+   "src": "https://www.pexels.com/photo/27771787/",
+   "by": "Zeynep Sude Emek",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/night/night-02.jpg",
+   "p": "wallpapers/night/prev/night-02.jpg",
+   "c": "night",
+   "n": "سماء الصحراء",
+   "src": "https://www.pexels.com/photo/38674439/",
+   "by": "Jul L. G.",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/night/night-03.jpg",
+   "p": "wallpapers/night/prev/night-03.jpg",
+   "c": "night",
+   "n": "نجوم الليل",
+   "src": "https://www.pexels.com/photo/38173710/",
+   "by": "Abbas Zaidi",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/night/night-04.jpg",
+   "p": "wallpapers/night/prev/night-04.jpg",
+   "c": "night",
+   "n": "الكعبة ليلًا",
+   "src": "https://www.pexels.com/photo/38789865/",
+   "by": "Shafeek",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/night/night-05.jpg",
+   "p": "wallpapers/night/prev/night-05.jpg",
+   "c": "night",
+   "n": "النبوي ليلًا",
+   "src": "https://www.pexels.com/photo/41606808/",
+   "by": "Ali Kazal",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/oled/oled-01.jpg",
+   "p": "wallpapers/oled/prev/oled-01.jpg",
+   "c": "oled",
+   "n": "عنقود نجوم",
+   "src": "https://www.pexels.com/photo/1341279/",
+   "by": "Kai Pilger",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/oled/oled-02.jpg",
+   "p": "wallpapers/oled/prev/oled-02.jpg",
+   "c": "oled",
+   "n": "سماء مرصّعة",
+   "src": "https://www.pexels.com/photo/18358576/",
+   "by": "Jozef Papp",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/oled/oled-03.jpg",
+   "p": "wallpapers/oled/prev/oled-03.jpg",
+   "c": "oled",
+   "n": "نجوم على سواد",
+   "src": "https://www.pexels.com/photo/17877136/",
+   "by": "Mo Eid",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/oled/oled-04.jpg",
+   "p": "wallpapers/oled/prev/oled-04.jpg",
+   "c": "oled",
+   "n": "الحجيج عند الكعبة",
+   "src": "https://www.pexels.com/photo/41078812/",
+   "by": "Umut YILDIZ",
+   "lic": "Pexels License",
+   "ph": 1
+  },
+  {
+   "f": "wallpapers/oled/oled-05.jpg",
+   "p": "wallpapers/oled/prev/oled-05.jpg",
+   "c": "oled",
+   "n": "مسجد مضاء",
+   "src": "https://www.pexels.com/photo/19685840/",
+   "by": "Kadir Canik",
+   "lic": "Pexels License",
+   "ph": 1
   }
  ]
 }

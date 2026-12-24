@@ -28,7 +28,7 @@ window.NOOR_WALL=async function(){
   const host=V();
   host.innerHTML=`<div class="card"><div class="row" style="justify-content:space-between"><b>الخلفيات</b><span class="mut" id="wcount">…</span></div>
   <div class="row" id="wcats" style="flex-wrap:wrap;gap:6px"></div>
-  <div class="warn">كل الخلفيات من تصميمنا. الشبكة تحمّل صورًا صغيرة، والصورة الكاملة 1440×3200 تُنزَّل عند الحفظ وتُحفظ في معرض الصور.</div>
+  <div class="warn">صور فوتوغرافية حقيقية مرخّصة للاستخدام داخل التطبيق. الشبكة تحمّل صورًا صغيرة، والصورة الكاملة 1440×3200 تُنزَّل عند الحفظ وتُحفظ في معرض الصور.</div>
   <div id="wgrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px"></div>
   <div class="warn" id="wnote" style="display:none">تعذر تحميل قائمة الخلفيات. تحتاج اتصالًا بالإنترنت أول مرة.</div></div>`;
   const cats=host.querySelector('#wcats'),grid=host.querySelector('#wgrid'),note=host.querySelector('#wnote'),cnt=host.querySelector('#wcount');
